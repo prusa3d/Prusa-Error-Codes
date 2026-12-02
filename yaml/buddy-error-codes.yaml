@@ -1842,11 +1842,11 @@ Errors:
 
   - code: "XX824"
     title: "Warning"
-    text: "G-Code transfer running too slow. Check your network for issues or use different USB drive. Press Continue to resume printing."
+    text: "The G-code download is behind the print. The print resumes when enough data has arrived."
     id: "NOT_DOWNLOADED"
     type: "CONNECT"
     gui_layout: "warning_dialog"
-    approved: true
+    approved: false
 
   - code: "XX825"
     title: "Warning"
