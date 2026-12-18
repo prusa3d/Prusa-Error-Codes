@@ -481,6 +481,14 @@ Errors:
     gui_layout: "warning_dialog"
     approved: true
 
+  - code: "XX151"
+    printers: [MK4, COREONE, COREONEL, COREONE_INDX, COREONEL_INDX, XL]
+    title: "PA CALIBRATION FAILED"
+    text: "Pressure advance calibration failed. Retry, or continue the print without it.\nCaution: the nozzle may be hot."
+    id: "PA_CALIBRATION_FAILED"
+    gui_layout: "warning_dialog"
+    approved: false
+
   # TEMPERATURE    xx2xx
 
   - code: "XX201"
