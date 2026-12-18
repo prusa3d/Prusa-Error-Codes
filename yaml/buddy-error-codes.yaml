@@ -483,8 +483,8 @@ Errors:
 
   - code: "XX151"
     printers: [MK4, COREONE, COREONEL, COREONE_INDX, COREONEL_INDX, XL]
-    title: "PA Calibration Failed"
-    text: "Pressure advance calibration did not finish. Make sure the filament is loaded and the nozzle extrudes freely, then retry, or continue the print without it.\nCaution: the nozzle may be hot."
+    title: "PA CALIBRATION FAILED"
+    text: "Pressure advance calibration failed. Retry, or continue the print without it.\nCaution: the nozzle may be hot."
     id: "PA_CALIBRATION_FAILED"
     gui_layout: "warning_dialog"
     approved: false
